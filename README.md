@@ -7,14 +7,14 @@
 
 ### How do I get set up? ###
 
-{{{
+´´´
 mkdir build
 cd build
 cmake ..
 make
 cd ..
 ./bin/q....
-}}}
+´´´
 
 ### Contribution guidelines ###
 
